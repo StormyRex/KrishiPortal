@@ -1,0 +1,12 @@
+# Database Credentials (SECURITY RISK)
+config/db.php
+
+# Environment specific files
+.DS_Store
+Thumbs.db
+error_log
+access_log
+
+# Build scripts (Optional)
+# If you want to keep the generator script in the repo, comment the line below
+# build_project.php
